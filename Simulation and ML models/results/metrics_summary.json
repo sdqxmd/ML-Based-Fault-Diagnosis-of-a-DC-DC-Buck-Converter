@@ -1,0 +1,311 @@
+{
+  "split_info": {
+    "train_runs": 121,
+    "test_runs": 39,
+    "train_windows": 1089,
+    "test_windows": 351,
+    "test_normal_windows": 81,
+    "test_transient_windows": 12
+  },
+  "models": {
+    "Conventional Baseline": {
+      "accuracy": 0.7322,
+      "macro_f1": 0.6824,
+      "far_all_normal": 0.8765,
+      "far_steady_normal": 0.8551,
+      "far_transient_normal": 1.0,
+      "per_class": {
+        "Normal": {
+          "precision": 0.4167,
+          "recall": 0.1235,
+          "f1": 0.1905,
+          "support": 81
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 90
+        },
+        "Cap Degrad.": {
+          "precision": 0.5205,
+          "recall": 0.8444,
+          "f1": 0.6441,
+          "support": 90
+        },
+        "Sensor Fault": {
+          "precision": 0.8901,
+          "recall": 0.9,
+          "f1": 0.895,
+          "support": 90
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          61,
+          10
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          76,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          81
+        ]
+      ],
+      "best_params": {
+        "tau_d": 0.035,
+        "tau_vpp": 0.22
+      },
+      "cv_macro_f1": 0.6934
+    },
+    "Random Forest": {
+      "accuracy": 0.9487,
+      "macro_f1": 0.9474,
+      "far_all_normal": 0.0988,
+      "far_steady_normal": 0.087,
+      "far_transient_normal": 0.1667,
+      "per_class": {
+        "Normal": {
+          "precision": 0.8795,
+          "recall": 0.9012,
+          "f1": 0.8902,
+          "support": 81
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 90
+        },
+        "Cap Degrad.": {
+          "precision": 1.0,
+          "recall": 0.9889,
+          "f1": 0.9944,
+          "support": 90
+        },
+        "Sensor Fault": {
+          "precision": 0.9101,
+          "recall": 0.9,
+          "f1": 0.905,
+          "support": 90
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          89,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          81
+        ]
+      ],
+      "best_params": {
+        "n_estimators": 60,
+        "max_depth": 10,
+        "min_samples_leaf": 5
+      },
+      "cv_macro_f1": 0.9558
+    },
+    "RBF-SVM": {
+      "accuracy": 0.8803,
+      "macro_f1": 0.8766,
+      "far_all_normal": 0.1481,
+      "far_steady_normal": 0.1739,
+      "far_transient_normal": 0.0,
+      "per_class": {
+        "Normal": {
+          "precision": 0.697,
+          "recall": 0.8519,
+          "f1": 0.7667,
+          "support": 81
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 90
+        },
+        "Cap Degrad.": {
+          "precision": 0.989,
+          "recall": 1.0,
+          "f1": 0.9945,
+          "support": 90
+        },
+        "Sensor Fault": {
+          "precision": 0.8451,
+          "recall": 0.6667,
+          "f1": 0.7453,
+          "support": 90
+        }
+      },
+      "confusion_matrix": [
+        [
+          69,
+          0,
+          1,
+          11
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          90,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          60
+        ]
+      ],
+      "best_params": {
+        "C": 10.0,
+        "gamma": 0.1
+      },
+      "cv_macro_f1": 0.8207
+    },
+    "MLP Neural Net": {
+      "accuracy": 0.9487,
+      "macro_f1": 0.9472,
+      "far_all_normal": 0.0,
+      "far_steady_normal": 0.0,
+      "far_transient_normal": 0.0,
+      "per_class": {
+        "Normal": {
+          "precision": 0.8182,
+          "recall": 1.0,
+          "f1": 0.9,
+          "support": 81
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 90
+        },
+        "Cap Degrad.": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 90
+        },
+        "Sensor Fault": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889,
+          "support": 90
+        }
+      },
+      "confusion_matrix": [
+        [
+          81,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          90,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          90,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          72
+        ]
+      ],
+      "best_params": {
+        "hidden_units": 16,
+        "alpha": 0.001
+      },
+      "cv_macro_f1": 0.9516
+    }
+  },
+  "top_features": [
+    {
+      "feature": "abs_duty_residual",
+      "importance": 0.1901
+    },
+    {
+      "feature": "esr_proxy",
+      "importance": 0.1442
+    },
+    {
+      "feature": "duty_residual",
+      "importance": 0.1338
+    },
+    {
+      "feature": "vout_fft_20k",
+      "importance": 0.1225
+    },
+    {
+      "feature": "iL_zero_frac",
+      "importance": 0.0464
+    },
+    {
+      "feature": "duty_std",
+      "importance": 0.0414
+    },
+    {
+      "feature": "iL_fft_20k",
+      "importance": 0.0401
+    },
+    {
+      "feature": "iL_mean",
+      "importance": 0.0389
+    },
+    {
+      "feature": "duty_mean",
+      "importance": 0.0384
+    },
+    {
+      "feature": "iL_min",
+      "importance": 0.0335
+    }
+  ]
+}

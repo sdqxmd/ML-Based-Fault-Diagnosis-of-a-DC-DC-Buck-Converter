@@ -1,0 +1,233 @@
+{
+  "test_windows": 1440,
+  "models": {
+    "Conventional Baseline": {
+      "accuracy": 0.7771,
+      "macro_f1": 0.7592,
+      "far_all_normal": 0.7139,
+      "per_class": {
+        "Normal": {
+          "precision": 0.7254,
+          "recall": 0.2861,
+          "f1": 0.4104,
+          "support": 360
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 360
+        },
+        "Cap Degrad.": {
+          "precision": 0.5414,
+          "recall": 0.9083,
+          "f1": 0.6784,
+          "support": 360
+        },
+        "Sensor Fault": {
+          "precision": 0.985,
+          "recall": 0.9139,
+          "f1": 0.9481,
+          "support": 360
+        }
+      },
+      "confusion_matrix": [
+        [
+          103,
+          0,
+          252,
+          5
+        ],
+        [
+          0,
+          360,
+          0,
+          0
+        ],
+        [
+          33,
+          0,
+          327,
+          0
+        ],
+        [
+          6,
+          0,
+          25,
+          329
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9861,
+      "macro_f1": 0.9862,
+      "far_all_normal": 0.0,
+      "per_class": {
+        "Normal": {
+          "precision": 0.9474,
+          "recall": 1.0,
+          "f1": 0.973,
+          "support": 360
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 360
+        },
+        "Cap Degrad.": {
+          "precision": 1.0,
+          "recall": 0.9917,
+          "f1": 0.9958,
+          "support": 360
+        },
+        "Sensor Fault": {
+          "precision": 1.0,
+          "recall": 0.9528,
+          "f1": 0.9758,
+          "support": 360
+        }
+      },
+      "confusion_matrix": [
+        [
+          360,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          360,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          357,
+          0
+        ],
+        [
+          17,
+          0,
+          0,
+          343
+        ]
+      ]
+    },
+    "RBF-SVM": {
+      "accuracy": 0.8458,
+      "macro_f1": 0.846,
+      "far_all_normal": 0.2611,
+      "per_class": {
+        "Normal": {
+          "precision": 0.6803,
+          "recall": 0.7389,
+          "f1": 0.7084,
+          "support": 360
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 360
+        },
+        "Cap Degrad.": {
+          "precision": 1.0,
+          "recall": 0.9889,
+          "f1": 0.9944,
+          "support": 360
+        },
+        "Sensor Fault": {
+          "precision": 0.7087,
+          "recall": 0.6556,
+          "f1": 0.6811,
+          "support": 360
+        }
+      },
+      "confusion_matrix": [
+        [
+          266,
+          0,
+          0,
+          94
+        ],
+        [
+          0,
+          360,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          356,
+          3
+        ],
+        [
+          124,
+          0,
+          0,
+          236
+        ]
+      ]
+    },
+    "MLP Neural Net": {
+      "accuracy": 0.9639,
+      "macro_f1": 0.964,
+      "far_all_normal": 0.05,
+      "per_class": {
+        "Normal": {
+          "precision": 0.9096,
+          "recall": 0.95,
+          "f1": 0.9293,
+          "support": 360
+        },
+        "Open-Switch": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 360
+        },
+        "Cap Degrad.": {
+          "precision": 1.0,
+          "recall": 0.9917,
+          "f1": 0.9958,
+          "support": 360
+        },
+        "Sensor Fault": {
+          "precision": 0.9481,
+          "recall": 0.9139,
+          "f1": 0.9307,
+          "support": 360
+        }
+      },
+      "confusion_matrix": [
+        [
+          342,
+          0,
+          0,
+          18
+        ],
+        [
+          0,
+          360,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          357,
+          0
+        ],
+        [
+          31,
+          0,
+          0,
+          329
+        ]
+      ]
+    }
+  }
+}
