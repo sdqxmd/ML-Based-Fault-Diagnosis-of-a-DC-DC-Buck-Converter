@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="./Simulations%20and%20ML%20models"><img src="https://img.shields.io/badge/Simulation_%26_ML_Folder-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse the simulation and ML folder" /></a>
+  <a href="./Simulation%20and%20ML%20models"><img src="https://img.shields.io/badge/Simulation_%26_ML_Folder-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Browse the simulation and ML folder" /></a>
   <a href="./Project%20Images"><img src="https://img.shields.io/badge/Project_Images-161B22?style=for-the-badge&logo=github&logoColor=F97316" alt="Browse project images" /></a>
 </p>
 
@@ -101,8 +101,8 @@
 </table>
 
 <p align="center">
-  <a href="./Simulations%20and%20ML%20models/results/figures/fig1_fault_waveforms.png">
-    <img src="./Simulations%20and%20ML%20models/results/figures/fig1_fault_waveforms.png" width="85%" alt="Output voltage and inductor current for the four classes" />
+  <a href="./Simulation%20and%20ML%20models/results/figures/fig1_fault_waveforms.png">
+    <img src="./Simulation%20and%20ML%20models/results/figures/fig1_fault_waveforms.png" width="85%" alt="Output voltage and inductor current for the four classes" />
   </a>
 </p>
 
@@ -223,19 +223,19 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="./Simulations%20and%20ML%20models/matlab"><b>matlab</b></a></td>
+      <td align="center"><a href="./Simulation%20and%20ML%20models/matlab"><b>matlab</b></a></td>
       <td align="center">Simulink model and a script that runs any case</td>
     </tr>
     <tr>
-      <td align="center"><a href="./Simulations%20and%20ML%20models/python"><b>python</b></a></td>
+      <td align="center"><a href="./Simulation%20and%20ML%20models/python"><b>python</b></a></td>
       <td align="center">Simulator, feature extraction, training, and cross-check scripts</td>
     </tr>
     <tr>
-      <td align="center"><a href="./Simulations%20and%20ML%20models/data"><b>data</b></a></td>
+      <td align="center"><a href="./Simulation%20and%20ML%20models/data"><b>data</b></a></td>
       <td align="center">Run settings, extracted features, and Simulink recordings</td>
     </tr>
     <tr>
-      <td align="center"><a href="./Simulations%20and%20ML%20models/results"><b>results</b></a></td>
+      <td align="center"><a href="./Simulation%20and%20ML%20models/results"><b>results</b></a></td>
       <td align="center">Metrics and figures</td>
     </tr>
     <tr>
@@ -247,7 +247,7 @@
 
 <h3 align="center">▶️ How to Run</h3>
 
-**Python**, from the `Simulations and ML models/python` folder:
+**Python**, from the `Simulation and ML models/python` folder:
 
 ```bash
 pip install -r requirements.txt
@@ -260,7 +260,7 @@ python 04_cross_check_simulink.py     # tests the models on Simulink data
 Run the steps in order the first time, because step 3 uses the recordings from step 1 to draw its figures. Step 4 also works on its own with the included files.
 `03_train_sklearn_reference.py` is an optional scikit-learn version with a different data split.
 
-**MATLAB** (with Simulink and Simscape), from the `Simulations and ML models/matlab` folder:
+**MATLAB** (with Simulink and Simscape), from the `Simulation and ML models/matlab` folder:
 
 ```matlab
 run_buck_model        % normal operation with a load step
@@ -320,8 +320,8 @@ run_buck_model(125)   % sensor fault
 </p>
 
 <p align="center">
-  <a href="./Simulations%20and%20ML%20models/results/figures/fig2_physics_signatures.png">
-    <img src="./Simulations%20and%20ML%20models/results/figures/fig2_physics_signatures.png" width="85%" alt="20 kHz ripple separates capacitor degradation, and the duty residual separates sensor faults" />
+  <a href="./Simulation%20and%20ML%20models/results/figures/fig2_physics_signatures.png">
+    <img src="./Simulation%20and%20ML%20models/results/figures/fig2_physics_signatures.png" width="85%" alt="20 kHz ripple separates capacitor degradation, and the duty residual separates sensor faults" />
   </a>
 </p>
 
@@ -466,8 +466,8 @@ run_buck_model(125)   % sensor fault
 </table>
 
 <p align="center">
-  <a href="./Simulations%20and%20ML%20models/results/figures/fig3_confusion_matrices.png">
-    <img src="./Simulations%20and%20ML%20models/results/figures/fig3_confusion_matrices.png" width="85%" alt="Confusion matrices for the four methods" />
+  <a href="./Simulation%20and%20ML%20models/results/figures/fig3_confusion_matrices.png">
+    <img src="./Simulation%20and%20ML%20models/results/figures/fig3_confusion_matrices.png" width="85%" alt="Confusion matrices for the four methods" />
   </a>
 </p>
 
@@ -477,8 +477,8 @@ run_buck_model(125)   % sensor fault
 </p>
 
 <p align="center">
-  <a href="./Simulations%20and%20ML%20models/results/figures/fig4_comparison_and_importance.png">
-    <img src="./Simulations%20and%20ML%20models/results/figures/fig4_comparison_and_importance.png" width="85%" alt="Model comparison and the ten most important Random Forest features" />
+  <a href="./Simulation%20and%20ML%20models/results/figures/fig4_comparison_and_importance.png">
+    <img src="./Simulation%20and%20ML%20models/results/figures/fig4_comparison_and_importance.png" width="85%" alt="Model comparison and the ten most important Random Forest features" />
   </a>
 </p>
 
